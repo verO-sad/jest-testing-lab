@@ -47,8 +47,7 @@ expect(divide(7, 2)).toBe(3.5);
 });
 test("should throw error when dividing by zero", () => {
 // Проверка выброса исключения
-expect(() => divide(10, 0)).toThrow("Division by zero is not allo
-wed");
+expect(() => divide(10, 0)).toThrow("Division by zero is not allowed");
 });
 });
 // Подгруппа: тесты для проверки чѐтности
